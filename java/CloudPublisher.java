@@ -86,7 +86,7 @@ public final class CloudPublisher {
     }
 
     public static void main(String[] args) throws Exception {
-        if(!DB_URL.matches("https://[a-zA-Z0-9.-]+\\.firebasedatabase\\.app"))
+        if(!DB_URL.matches("https://[a-zA-Z0-9.-]+\\.(?:firebasedatabase\\.app|firebaseio\\.com)"))
             throw new IllegalArgumentException("FIREBASE_DB_URL must be an HTTPS Firebase Realtime Database URL");
         System.out.println("EV Health Guardian cloud publisher starting. Keep the desktop dashboard running.");
         String token=login();
