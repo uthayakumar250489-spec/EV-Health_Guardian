@@ -3,7 +3,7 @@ const cfg = window.EV_CONFIG || {};
 const el = id => document.getElementById(id);
 const MAX_AGE_MS=12000,history=[], MAX_POINTS=40;
 let latest=null, fetchedAt=0;
-const validUrl = typeof cfg.databaseURL==="string" && /^https:\/\/[a-z0-9.-]+\.firebasedatabase\.app\/?$/i.test(cfg.databaseURL);
+const validUrl = typeof cfg.databaseURL==="string" && /^https:\/\/[a-z0-9.-]+\.(?:firebasedatabase\.app|firebaseio\.com)\/?$/i.test(cfg.databaseURL);
 const url = validUrl ? cfg.databaseURL.replace(/\/$/,"") + "/stations/EV-001/latest.json" : null;
 function setConnection(label,state){el("connection").textContent=label;el("connectionDot").className="dot "+state;}
 function num(value,digits){const n=Number(value);return Number.isFinite(n)?n.toFixed(digits):"—";}
