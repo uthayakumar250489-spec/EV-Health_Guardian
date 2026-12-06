@@ -6,7 +6,7 @@
       "EV-001": {
         "latest": {
           ".read": true,
-          ".write": "auth != null && auth.uid === 'REPLACE_WITH_PUBLISHER_UID'",
+          ".write": "auth != null && auth.uid === 'JvAX9YdKDcb9jQhq83YV7BLrI7g2'",
           ".validate": "newData.hasChildren(['temperature','voltage','current','power','status','aiStatus','timestamp']) && newData.childrenCount() === 7",
           "temperature": {".validate": "newData.isNumber() && newData.val() >= -55 && newData.val() <= 125"},
           "voltage": {".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 26"},
