@@ -6,15 +6,32 @@
       "EV-001": {
         "latest": {
           ".read": true,
-          ".write": "auth != null && auth.uid === 'JvAX9YdKDcb9jQhq83YV7BLrI7g2'",
-          ".validate": "newData.hasChildren(['temperature','voltage','current','power','status','aiStatus','timestamp']) && newData.childrenCount() === 7",
-          "temperature": {".validate": "newData.isNumber() && newData.val() >= -55 && newData.val() <= 125"},
-          "voltage": {".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 26"},
-          "current": {".validate": "newData.isNumber() && newData.val() >= -100 && newData.val() <= 5000"},
-          "power": {".validate": "newData.isNumber() && newData.val() >= -500 && newData.val() <= 130000"},
-          "status": {".validate": "newData.isString() && (newData.val() === 'NORMAL' || newData.val() === 'ABNORMAL')"},
-          "aiStatus": {".validate": "newData.isString() && (newData.val() === 'NORMAL' || newData.val() === 'ABNORMAL' || newData.val() === 'PENDING')"},
-          "timestamp": {".validate": "newData.isNumber() && newData.val() > 0"}
+          ".write": "auth != null && auth.uid === 'JvAX9YdKDcb9jQhq83YV7BLrI7g2' && newData.exists()",
+          ".validate": "newData.hasChildren(['temperature','voltage','current','power','status','aiStatus','timestamp'])",
+          "temperature": {
+            ".validate": "newData.isNumber() && newData.val() >= -55 && newData.val() <= 125"
+          },
+          "voltage": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 26"
+          },
+          "current": {
+            ".validate": "newData.isNumber() && newData.val() >= -100 && newData.val() <= 5000"
+          },
+          "power": {
+            ".validate": "newData.isNumber() && newData.val() >= -500 && newData.val() <= 130000"
+          },
+          "status": {
+            ".validate": "newData.isString() && (newData.val() === 'NORMAL' || newData.val() === 'ABNORMAL')"
+          },
+          "aiStatus": {
+            ".validate": "newData.isString() && (newData.val() === 'NORMAL' || newData.val() === 'ABNORMAL' || newData.val() === 'PENDING')"
+          },
+          "timestamp": {
+            ".validate": "newData.isNumber() && newData.val() > 0"
+          },
+          "$other": {
+            ".validate": false
+          }
         }
       }
     }
