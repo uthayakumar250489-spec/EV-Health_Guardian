@@ -1,5 +1,10 @@
 # EV Health Guardian — Live Web Dashboard
 
+### [🌐 Open EV Health Guardian Web Dashboard](https://uthayakumar250489-spec.github.io/EV-Health_Guardian/)
+
+> The page is published as a web interface. Real sensor readings will appear only after Firebase and the Java CloudPublisher are configured and running.
+
+
 This repository hosts the companion **read-only web dashboard** for the existing ESP32 + Java RMI + Weka project. The desktop app remains the source of sensor readings and AI classifications.
 
 ## Status
