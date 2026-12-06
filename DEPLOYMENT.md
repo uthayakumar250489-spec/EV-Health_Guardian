@@ -15,7 +15,7 @@
 4. Authentication > Sign-in method > Email/Password > Enable.
 5. Authentication > Users > Add user. Create a **new dedicated publisher** email/password (not your Gmail app password). Copy that user's **UID** from the Users table.
 6. Realtime Database > Rules. Paste the file firebase/database.rules.json, replacing REPLACE_WITH_PUBLISHER_UID with the dedicated user's actual UID, then Publish. Other paths remain private. Only the newest station telemetry is public. **Never use test-mode write rules in production.**
-7. Edit config.js: replace PASTE_FIREBASE_DATABASE_URL_HERE with the database URL. No passwords in web files.
+7. Edit config.js: verify the Firebase database URL in config.js (already entered: https://ev-health-guardian-default-rtdb.firebaseio.com). No passwords in web files.
 
 ## Step 2 — Java RMI publisher
 1. Back up your existing Eclipse project EVHealthGaurdian.
@@ -37,7 +37,7 @@ The publisher does not open COM3; it only calls your existing Java RMI service o
 1. In GitHub repo Settings > Pages > Build and deployment select **Deploy from a branch**.
 2. Choose **main** and **/(root)**, then Save.
 3. Open https://uthayakumar250489-spec.github.io/EV-Health_Guardian/ .
-4. If it says configuration required, edit config.js and commit the Firebase database URL.
+4. If it says configuration required, verify config.js points to the Firebase database URL.
 5. Test using mobile data, with the Java app still running on the laptop.
 
 This is a low-voltage educational demo, not a certified EV charging safety monitor.
